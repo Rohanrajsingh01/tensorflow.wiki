@@ -29,35 +29,30 @@ For more details, refer to the [TensorFlow API documentation](https://www.tensor
 ```bash
 pip install tensorflow
 
-Install TensorFlow for GPU (CUDA-enabled systems):
+##Install TensorFlow for GPU (CUDA-enabled systems):
 TensorFlow provides builds optimized for GPU support, which can be installed using:
 
-bash
-Copy code
+```bash
 pip install tensorflow-gpu
-Install TensorFlow for CPU-only environments:
-bash
-Copy code
+##Install TensorFlow for CPU-only environments:
+```bash
 pip install tensorflow-cpu
-Update TensorFlow:
+###Update TensorFlow:
 Use the --upgrade flag to update:
 
-bash
-Copy code
+```bash
 pip install --upgrade tensorflow
-Nightly Builds:
-Access nightly builds for testing with:
+##Nightly Builds:
+###Access nightly builds for testing with:
 
-bash
-Copy code
+```bash
 pip install tf-nightly
-For more installation details, see the TensorFlow installation guide.
+###For more installation details, see the TensorFlow installation guide.
 
-Getting Started Example
-Here's a simple TensorFlow program:
+##Getting Started Example
+###Here's a simple TensorFlow program:
 
-python
-Copy code
+```python
 import tensorflow as tf
 
 # Add two numbers
@@ -68,10 +63,10 @@ hello = tf.constant('Hello, TensorFlow!')
 print(hello.numpy())  # Output: b'Hello, TensorFlow!'
 For more examples and tutorials, visit the TensorFlow Tutorials page.
 
-Contribution Guidelines
+###Contribution Guidelines
 Developers interested in contributing should review the Contribution Guidelines.
 
-Where to Engage:
+##Where to Engage:
 Issues: Tracked via [GitHub Issues](https://github.com/tensorflow/tensorflow/issues).
 Discussions: Use the TensorFlow Forum or [Stack Overflow](https://stackoverflow.com/questions/tagged/tensorflow) for questions.
 Patching and Building TensorFlow
@@ -82,14 +77,14 @@ Cherry-picking changes.
 Resolving conflicts.
 Building TensorFlow pip packages from source.
 Continuous Build Status and Community Builds
-TensorFlow provides:
+###TensorFlow provides:
 
 Build Status Information for various systems (Linux, macOS, Windows).
 A Community-Supported Build Table for additional resources.
 View the TensorFlow Build Status.
 
-Resources and Community Links
-Official Resources:
+##Resources and Community Links
+###Official Resources:
 [TensorFlow.org](https://www.tensorflow.org/)
 Tutorials, Examples, and Blogs
 Social Channels:
