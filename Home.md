@@ -28,39 +28,36 @@ For more details, refer to the [TensorFlow API documentation](https://www.tensor
 ## Install TensorFlow
 To install TensorFlow, use the following command:
 
-```bash
-pip install tensorflow
+`pip install tensorflow`
 Install TensorFlow for GPU (CUDA-enabled systems)
 TensorFlow provides builds optimized for GPU support, which can be installed using:
 
 bash
 Copy code
-pip install tensorflow-gpu
-Install TensorFlow for CPU-only environments
+`pip install tensorflow-gpu`
+### Install TensorFlow for CPU-only environments
 For systems without GPU support, install TensorFlow with the following command:
-
-bash
-Copy code
+```bash
 pip install tensorflow-cpu
-Update TensorFlow
-Use the --upgrade flag to update TensorFlow to the latest version:
+```
+### Update TensorFlow
+Use the `--upgrade` flag to update TensorFlow to the latest version:
 
-bash
-Copy code
+```bash
 pip install --upgrade tensorflow
+```
 Nightly Builds
 Access nightly builds of TensorFlow for testing:
 
-bash
-Copy code
+```bash
 pip install tf-nightly
+```
 For more installation details, see the TensorFlow Installation Guide.
 
-Getting Started Example
-Here’s a simple program using TensorFlow:
+# Getting Started Example
+### Here’s a simple program using TensorFlow:
 
-python
-Copy code
+```python
 import tensorflow as tf
 
 # Add two numbers
@@ -70,22 +67,22 @@ print(tf.add(1, 2).numpy())  # Output: 3
 hello = tf.constant('Hello, TensorFlow!')
 print(hello.numpy())  # Output: b'Hello, TensorFlow!'
 For more examples and tutorials, visit the TensorFlow Tutorials page.
-
-Contribution Guidelines
+```
+## Contribution Guidelines
 Developers interested in contributing should review the Contribution Guidelines.
 
-Where to Engage
-Issues: Tracked via [GitHub Issues](https://github.com/tensorflow/tensorflow/issues).
-Discussions: Use the TensorFlow Forum or [Stack Overflow](https://stackoverflow.com/questions/tagged/tensorflow) for questions.
+### Where to Engage
+**Issues**: Tracked via [GitHub Issues](https://github.com/tensorflow/tensorflow/issues).
+**Discussions**: Use the TensorFlow Forum or [Stack Overflow](https://stackoverflow.com/questions/tagged/tensorflow) for questions.
 Patching and Building TensorFlow
-The TensorFlow Development Guide provides instructions on:
+### The TensorFlow Development Guide provides instructions on:
 
 Patching specific TensorFlow versions.
 Cherry-picking changes.
 Resolving conflicts.
 Building TensorFlow pip packages from source.
 Continuous Build Status and Community Builds
-TensorFlow provides:
+## TensorFlow provides:
 
 Build Status Information for various systems (Linux, macOS, Windows).
 A Community-Supported Build Table for additional resources.
